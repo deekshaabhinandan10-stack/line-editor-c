@@ -1,19 +1,17 @@
 # Line Editor Help
 
-Commands
-
 1. Insert Line
-   Example:
-   Insert text at line 1
+   Usage:
+   Enter line number and text to insert.
 
 2. Delete Line
-   Example:
-   Delete line 2
+   Usage:
+   Enter line number to delete.
 
 3. Display Document
-   Example:
-   Show all lines with line numbers
+   Usage:
+   Displays all lines with line numbers.
 
 4. Exit
-   Example:
-   Close the editor
+   Usage:
+   Closes the editor program.
